@@ -54,7 +54,7 @@ Username: budi123
 Email: budi@email.com
 
 === Profile User 2 ===
-Username: siti_cantik
-Email: siti@gmail.com
+Username: kesi_cantik
+Email: kesi@kesmail.com
 ```
 # GDGoC-BackEnd-Dev

@@ -25,6 +25,6 @@ const user1 = new UserAccount(1, "fahri123", "jrotty@fmail.com");
 console.log("=== Profile User ===");
 user1.getProfile();
 
-const user2 = new UserAccount(2, "siti_cantik", "siti@gmail.com");
+const user2 = new UserAccount(2, "kesi_cantik", "kesi@kesmail.com");
 console.log("\n=== Profile User 2 ===");
 user2.getProfile();
